@@ -1,0 +1,7 @@
+name: ProbeLabels
+on: [workflow_dispatch]
+jobs:
+  u: { runs-on: ubuntu-latest, steps: [{ run: echo hi }] }
+  m14: { runs-on: macos-14, steps: [{ run: echo hi }] }
+  m15i: { runs-on: macos-15-intel, steps: [{ run: echo hi }] }
+  m15: { runs-on: macos-15, steps: [{ run: echo hi }] }
